@@ -53,8 +53,8 @@ The platform supports live tracking, real-time fare negotiation, dynamic surge p
 
 Clone the repository to your local machine:
 ```bash
-git clone https://github.com/Dhanushcj/Movex-Cab.git
-cd Movex-Cab
+git clone https://github.com/selvakumarc029-alt/Movex_cab.git
+cd Movex_cab
 ```
 
 ---
